@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mahmoud Safwat | Senior Web Developer & Data Scientist</title>
+
+  <!-- Preload critical resources -->
+  <link rel="preload" href="style.css" as="style">
+  <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" as="style">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <!-- Favicon -->
+  <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+  <!-- Canonical URL -->
+  <link rel="canonical" href="https://yourdomain.com">
+</head>
+
+<body>
+  <button class="logout-btn" onclick="logout()">
+    <i class="fas fa-sign-out-alt"></i> Logout
+  </button>
+  <!-- --------------------------------------------- -->
+  <!-- --------------------------------------------- -->
+  <!-- --------------------------------------------- -->
+  <div class="main-container">
+    <!-- menu & profile -->
+    <div class="menu-profile">
+      <header>
+        <nav aria-label="Main navigation">
+          <button class="dark-light-btn bg-gradient" aria-label="Toggle dark mode" id="theme-toggle">
+            <span class="theme-icon" aria-hidden="true">
+              <i class="fa-regular fa-sun"></i>
+            </span>
+            <span class="visually-hidden">Toggle dark mode</span>
+          </button>
+          <ul>
+            <li><a href="#about-us" data-label="About" aria-label="About section"><i class="fa-solid fa-address-book"
+                  aria-hidden="true"></i></a></li>
+            <li><a href="#skills" data-label="Skills" aria-label="Skills section"><i class="fa-solid fa-layer-group"
+                  aria-hidden="true"></i></a></li>
+            <li><a href="#services" data-label="Services" aria-label="Services section"><i
+                  class="fa-solid fa-screwdriver-wrench" aria-hidden="true"></i></a></li>
+            <li><a href="#portfolio" data-label="Project" aria-label="Project section"><i class="fa-solid fa-briefcase"
+                  aria-hidden="true"></i></a></li>
+            <li><a href="#resume" data-label="Resume" aria-label="Resume section"><i class="fa-solid fa-file-lines"
+                  aria-hidden="true"></i></a></li>
+            <li><a href="#contact" data-label="Contact" aria-label="Contact section"><i class="fa-solid fa-paper-plane"
+                  aria-hidden="true"></i></a></li>
+          </ul>
+        </nav>
+      </header>
+
+      <div class="profile-container">
+        <div class="user-profile bg-gradient">
+          <div class="user-profile-container">
+            <div class="user-profile-img">
+              <img src="profile.jpg" alt="Mahmoud Safwat professional headshot" loading="lazy" width="300" height="400">
+            </div>
+            <div class="user-profile-text">
+              <span>Senior Web Full Stack</span>
+              <h1>Mahmoud Safwat</h1>
+              <div class="profile-social-container">
+                <a href="https://www.facebook.com/share/1GMvYdsNCq/" class="social-icon" target="_blank"
+                  rel="noopener noreferrer" aria-label="Facebook">
+                  <i class="fa-brands fa-facebook-f"></i>
+                </a>
+                <a href="https://wa.me/201556202384?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%A3%D9%83%D8%AA%D8%B1"
+                  class="social-icon" target="_blank" aria-label="WhatsApp">
+                  <i class="fa-brands fa-whatsapp"></i>
+                </a>
+                <a href="https://mail.google.com/mail/?view=cm&fs=1&to=mahmoodsafwat23@gmail.com" class="social-icon"
+                  target="_blank" rel="noopener noreferrer" aria-label="Email">
+                  <i class="fa-brands fa-google"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/mahmoud-safwat-46328136b" class="social-icon" target="_blank"
+                  rel="noopener noreferrer" aria-label="LinkedIn">
+                  <i class="fa-brands fa-linkedin-in"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="user-profile-btns">
+            <a href="full stack mahmoud safwat CV Resume.pdf" download target="_blank"
+              rel="noopener noreferrer">Download CV</a>
+            <a href="https://wa.me/20156202384" target="_blank" rel="noopener noreferrer">
+              Contact Me
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main content -->
+    <main id="main-content" class="all-content">
+      <!-- About -->
+      <section id="about-us" class="section-container" aria-labelledby="about-heading">
+        <h3>Hello, I'm <span id="role" aria-live="polite"> Web Developer</span></h3>
+        <h1 id="about-heading">Senior Web Developer and <span>Data Scientist</span> Based in Egypt</h1>
+        <p>With over 4 years of experience in full-stack development and data architecture, I specialize in building
+          scalable web applications and data-driven solutions. My expertise spans across modern JavaScript frameworks,
+          cloud architecture, and machine learning implementations.</p>
+
+        <div class="project-container-about">
+          <div class="project-container-box">
+            <span class="counter" data-target="10">0</span>
+            <strong>Completed Projects</strong>
+          </div>
+          <div class="project-container-box">
+            <span class="counter" data-target="4">0</span>
+            <strong>Years of Experience</strong>
+          </div>
+          <div class="project-container-box">
+            <span class="counter" data-target="3">0</span>
+            <strong>Satisfied Clients</strong>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills -->
+      <section id="skills" class="section-container" aria-labelledby="skills-heading">
+        <div class="section-heading">
+          <span><i class="fa-solid fa-layer-group" aria-hidden="true"></i> Technical Skills</span>
+          <h3 id="skills-heading">Core Competencies</h3>
+        </div>
+
+        <div class="skill-box-container">
+          <div class="skill-box bg-gradient" data-aos="fade-up">
+            <div class="skill-box-content">
+              <i class="fa-brands fa-html5"></i><span>HTML5</span>
+            </div>
+            <div class="skill-box-bar"><span data-percent="95%"></span></div>
+            <span class="skill-box-percentage">95%</span>
+          </div>
+
+          <div class="skill-box bg-gradient" data-aos="fade-up">
+            <div class="skill-box-content">
+              <i class="fa-brands fa-css3-alt"></i><span>CSS</span>
+            </div>
+            <div class="skill-box-bar"><span data-percent="92%"></span></div>
+            <span class="skill-box-percentage">92%</span>
+          </div>
+
+          <div class="skill-box bg-gradient" data-aos="fade-up">
+            <div class="skill-box-content">
+              <i class="fa-brands fa-js"></i><span>JS</span>
+            </div>
+            <div class="skill-box-bar"><span data-percent="78%"></span></div>
+            <span class="skill-box-percentage">78%</span>
+          </div>
+
+          <div class="skill-box bg-gradient" data-aos="fade-up">
+            <div class="skill-box-content">
+              <i class="fa-brands fa-node-js"></i><span>NodeJS</span>
+            </div>
+            <div class="skill-box-bar"><span data-percent="80%"></span></div>
+            <span class="skill-box-percentage">80%</span>
+          </div>
+
+          <div class="skill-box bg-gradient" data-aos="fade-up">
+            <div class="skill-box-content">
+              <i class="fa-brands fa-react"></i><span>ReactJS</span>
+            </div>
+            <div class="skill-box-bar"><span data-percent="68%"></span></div>
+            <span class="skill-box-percentage">68%</span>
+          </div>
+
+          <div class="skill-box bg-gradient" data-aos="fade-up">
+            <div class="skill-box-content">
+              <i class="fa-solid fa-plug"></i><span>REST API</span>
+            </div>
+            <div class="skill-box-bar"><span data-percent="70%"></span></div>
+            <span class="skill-box-percentage">70%</span>
+          </div>
+        </div>
+
+        <p class="service-message">Looking for specific expertise? <a href="#contact">Let's discuss your project</a></p>
+      </section>
+
+      <!-- Services -->
+      <section id="services" class="section-container" aria-labelledby="services-heading">
+        <div class="section-heading">
+          <span><i class="fa-solid fa-screwdriver-wrench" aria-hidden="true"></i> Our Services</span>
+          <h3 id="services-heading">How I Can Help You</h3>
+        </div>
+
+        <div class="service-container">
+          <div class="service-box bg-gradient" data-aos="fade-right">
+            <div class="service-box-heading">
+              <div class="service-box-icon">
+                <img src="images/devops.png" alt="DevOps services icon" loading="lazy">
+              </div>
+              <div class="service-box-heading-text">
+                <span>DevOps & Cloud</span>
+                <strong>Infrastructure Solutions</strong>
+              </div>
+            </div>
+            <p class="service-box-details">Design and implementation of CI/CD pipelines, containerization with
+              Docker/Kubernetes, and cloud architecture on AWS/Azure.</p>
+            <a href="#contact" aria-label="Get started with DevOps services">Get Started <i
+                class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          </div>
+
+          <div class="service-box bg-gradient" data-aos="fade-left">
+            <div class="service-box-heading">
+              <div class="service-box-icon">
+                <img src="images/web.png" alt="Web development icon" loading="lazy">
+              </div>
+              <div class="service-box-heading-text">
+                <span>Web Development</span>
+                <strong>Custom Web Applications</strong>
+              </div>
+            </div>
+            <p class="service-box-details">Building responsive, performant web applications using modern frameworks like
+              React, Next.js, and Vue with optimized backends.</p>
+            <a href="#contact" aria-label="Get started with web development services">Get Started <i
+                class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          </div>
+
+          <div class="service-box bg-gradient" data-aos="fade-right">
+            <div class="service-box-heading">
+              <div class="service-box-icon">
+                <img src="images/data.png" alt="Data science icon" loading="lazy">
+              </div>
+              <div class="service-box-heading-text">
+                <span>Data Science</span>
+                <strong>AI/ML Solutions</strong>
+              </div>
+            </div>
+            <p class="service-box-details">Developing machine learning models, data pipelines, and visualization
+              dashboards to extract business insights from your data.</p>
+            <a href="#contact" aria-label="Get started with data science services">Get Started <i
+                class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          </div>
+
+          <div class="service-box bg-gradient" data-aos="fade-left">
+            <div class="service-box-heading">
+              <div class="service-box-icon">
+                <img src="images/consulting.png" alt="Consulting icon" loading="lazy">
+              </div>
+              <div class="service-box-heading-text">
+                <span>Consulting</span>
+                <strong>Technical Strategy</strong>
+              </div>
+            </div>
+            <p class="service-box-details">Architecture reviews, performance optimization, and technical leadership to
+              align technology with business objectives.</p>
+            <a href="#contact" aria-label="Get started with consulting services">Get Started <i
+                class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Project -->
+      <section id="portfolio" class="section-container" aria-labelledby="portfolio-heading">
+        <div class="section-heading">
+          <span><i class="fa-solid fa-briefcase" aria-hidden="true"></i> Project</span>
+          <h3 id="portfolio-heading">Selected Projects</h3>
+        </div>
+
+        <ul class="project-filter-list" role="tablist">
+          <li class="active" data-filter="all" role="tab" aria-selected="true">All</li>
+          <li data-filter="ReactJS" role="tab">React</li>
+          <li data-filter="NodeJS" role="tab">Node.js</li>
+          <li data-filter="Data" role="tab">Data Science</li>
+        </ul>
+
+        <!-- المشاريع الرئيسية -->
+        <div class="project-container" id="project-list">
+          <a href="https://example.com/project1" class="project-box" data-category="ReactJS" target="_blank">
+            <div class="project-box-img">
+              <img src="images/p1.jpg" alt="E-commerce platform dashboard" loading="lazy">
+            </div>
+            <div class="project-box-text-container">
+              <div class="project-box-text">
+                <strong>E-commerce Analytics Dashboard</strong>
+                <span>React, Redux, D3.js</span>
+              </div>
+              <div class="project-box-btn"><i class="fa-solid fa-arrow-up-right-from-square"></i></div>
+            </div>
+          </a>
+
+          <a href="https://example.com/project2" class="project-box" data-category="NodeJS" target="_blank">
+            <div class="project-box-img">
+              <img src="images/p2.jpg" alt="API gateway architecture" loading="lazy">
+            </div>
+            <div class="project-box-text-container">
+              <div class="project-box-text">
+                <strong>Microservices API <br>Gateway</strong>
+                <span>Node.js, Express, Kubernetes</span>
+              </div>
+              <div class="project-box-btn"><i class="fa-solid fa-arrow-up-right-from-square"></i></div>
+            </div>
+          </a>
+
+          <a href="https://example.com/project3" class="project-box" data-category="Data" target="_blank">
+            <div class="project-box-img">
+              <img src="images/p3.jpg" alt="Machine learning model visualization" loading="lazy">
+            </div>
+            <div class="project-box-text-container">
+              <div class="project-box-text">
+                <strong>Predictive Maintenance System</strong>
+                <span>Python, TensorFlow, AWS</span>
+              </div>
+              <div class="project-box-btn"><i class="fa-solid fa-arrow-up-right-from-square"></i></div>
+            </div>
+          </a>
+        </div>
+        <!-- المشاريع المخفية -->
+        <div id="more-projects" class="hidden-projects">
+          <a href="https://example.com/project4" class="project-box" data-category="ReactJS" target="_blank">
+            <div class="project-box-img">
+              <img src="images/p4.jpg" alt="CRM System" loading="lazy">
+            </div>
+            <div class="project-box-text-container">
+              <div class="project-box-text">
+                <strong>CRM System</strong>
+                <span>React, Firebase</span>
+              </div>
+              <div class="project-box-btn"><i class="fa-solid fa-arrow-up-right-from-square"></i></div>
+            </div>
+          </a>
+
+          <a href="https://example.com/project5" class="project-box" data-category="NodeJS" target="_blank">
+            <div class="project-box-img">
+              <img src="images/p5.jpg" alt="Inventory Management" loading="lazy">
+            </div>
+            <div class="project-box-text-container">
+              <div class="project-box-text">
+                <strong>Inventory Management</strong>
+                <span>Node.js, MongoDB</span>
+              </div>
+              <div class="project-box-btn"><i class="fa-solid fa-arrow-up-right-from-square"></i></div>
+            </div>
+          </a>
+
+          <a href="https://example.com/project6" class="project-box" data-category="Data" target="_blank">
+            <div class="project-box-img">
+              <img src="images/p6.jpg" alt="Data Visualization Dashboard" loading="lazy">
+            </div>
+            <div class="project-box-text-container">
+              <div class="project-box-text">
+                <strong>Data Visualization Dashboard</strong>
+                <span>Python, Plotly</span>
+              </div>
+              <div class="project-box-btn"><i class="fa-solid fa-arrow-up-right-from-square"></i></div>
+            </div>
+          </a>
+        </div>
+        <!-- زرار -->
+        <div class="view-more-container">
+          <button class="view-more-btn" onclick="toggleProjects()">View Full Project</button>
+        </div>
+
+
+      </section>
+
+
+      <!-- Resume -->
+      <section id="resume" class="section-container" aria-labelledby="resume-heading">
+        <div class="section-heading">
+          <span><i class="fa-regular fa-file-lines" aria-hidden="true"></i> Resume</span>
+          <h3 id="resume-heading">Experience & Education</h3>
+        </div>
+
+        <div class="edu-work-container">
+          <div class="work-container">
+            <span class="edu-work-label">
+              <i class="fa-solid fa-briefcase" aria-hidden="true"></i> Experience
+            </span>
+            <div class="edu-work-box-container">
+              <div class="edu-work-box" data-aos="flip-left">
+                <span class=" edu-work-year">2022 - Present</span>
+                <strong>Senior Full Stack Developer</strong>
+                <span class="edu-work-location">TechVision Inc., Los Angeles</span>
+                <p>Lead development of enterprise SaaS platform using React, Node.js, and AWS. Architected microservices
+                  infrastructure improving scalability by 300%.</p>
+              </div>
+
+              <div class="edu-work-box" data-aos="flip-left">
+                <span class="edu-work-year">2019 - 2022</span>
+                <strong>Data Engineer</strong>
+                <span class="edu-work-location">DataSystems Corp., San Francisco</span>
+                <p>Built ETL pipelines processing 10TB+ daily. Implemented machine learning models for predictive
+                  analytics with 92% accuracy.</p>
+              </div>
+
+              <div class="edu-work-box" data-aos="flip-left">
+                <span class="edu-work-year">2017 - 2019</span>
+                <strong>Web Developer</strong>
+                <span class="edu-work-location">Digital Solutions LLC, New York</span>
+                <p>Developed 30+ client websites using modern JavaScript frameworks. Improved average page load times by
+                  65%.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="edu-container">
+            <span class="edu-work-label">
+              <i class="fa-solid fa-building-columns" aria-hidden="true"></i> Education
+            </span>
+            <div class="edu-work-box-container">
+              <div class="edu-work-box" data-aos="flip-left">
+                <span class="edu-work-year">2015 - 2017</span>
+                <strong>MSc Computer Science</strong>
+                <span class="edu-work-location">Stanford University</span>
+                <p>Specialized in Artificial Intelligence and Distributed Systems. Thesis on Neural Networks for Image
+                  Recognition.</p>
+              </div>
+
+              <div class="edu-work-box" data-aos="flip-left">
+                <span class="edu-work-year">2011 - 2015</span>
+                <strong>BS Software Engineering</strong>
+                <span class="edu-work-location">University of California</span>
+                <p>Graduated with honors. Focus on Full Stack Development and Database Systems.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="certifications-container">
+          <h4>Certifications</h4>
+          <div class="certifications-grid">
+            <div class="certification-badge">
+              <img src="images/aws-certified.png" alt="AWS Certified Solutions Architect" loading="lazy">
+              <span>AWS Solutions Architect</span>
+            </div>
+            <div class="certification-badge">
+              <img src="images/google-cloud.png" alt="Google Cloud Professional" loading="lazy">
+              <span>Google Cloud Engineer</span>
+            </div>
+            <div class="certification-badge">
+              <img src="images/react-certified.png" alt="React Certified Developer" loading="lazy">
+              <span>React Certified</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section id="contact" class="section-container" aria-labelledby="contact-heading">
+        <div class="section-heading">
+          <span><i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Contact</span>
+          <h3 id="contact-heading">Let's Work Together</h3>
+        </div>
+
+        <div class="contact-box-container">
+          <div class="contact-box bg-gradient" data-aos="fade-zoom-in">
+            <div class="contact-box-icon">
+              <i class="fa-solid fa-phone" aria-hidden="true"></i>
+              <strong>Phone</strong>
+            </div>
+            <a href="https://wa.me/201556202384" target="_blank" aria-label="WhatsApp">
+              +20 01556202384
+            </a>
+          </div>
+
+          <div class="contact-box bg-gradient" data-aos="fade-zoom-in">
+            <div class="contact-box-icon">
+              <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+              <strong>Email</strong>
+            </div>
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=mahmoodsafwat23@gmail.com" target="_blank"
+              aria-label="Email">
+              mahmoodsafwat23@gmail.com
+            </a>
+          </div>
+
+          <div class="contact-box bg-gradient" data-aos="fade-zoom-in">
+            <div class="contact-box-icon">
+              <i class="fa-solid fa-map-location-dot" aria-hidden="true"></i>
+              <strong>Location</strong>
+            </div>
+            <span>Giza, Egypt</span>
+          </div>
+        </div>
+
+        <form id="contact-form" class="contact-form" action="https://formspree.io/f/mjkodbno" method="POST">
+          <div class="form-group" data-aos="fade-zoom-in">
+            <label for="name" class="visually-hidden">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your Name" required>
+          </div>
+
+          <div class="form-group" data-aos="fade-zoom-in">
+            <label for="email" class="visually-hidden">Email</label>
+            <input type="email" id="email" name="_replyto" placeholder="Your Email" required>
+          </div>
+
+          <div class="form-group" data-aos="fade-zoom-in">
+            <label for="subject" class="visually-hidden">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="Subject">
+          </div>
+
+          <div class="form-group" data-aos="fade-zoom-in">
+            <label for="message" class="visually-hidden">Message</label>
+            <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+          </div>
+
+          <button type="submit" class="btn" data-aos="fade-zoom-in">
+            Send Message <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+          </button>
+
+          <p id="form-status" style="margin-top: 10px;"></p>
+        </form>
+        <div class="social-media">
+          <a href="https://www.facebook.com/share/1GMvYdsNCq/" class="social-icon" data-aos="fade-zoom-in"
+            target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+            <i class="fa-brands fa-facebook-f"></i>
+          </a>
+          <a href="https://wa.me/201556202384?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%A3%D9%83%D8%AA%D8%B1"
+            class="social-icon" data-aos="fade-zoom-in" target="_blank" aria-label="WhatsApp">
+            <i class="fa-brands fa-whatsapp"></i>
+          </a>
+          <a href="https://mail.google.com/mail/?view=cm&fs=1&to=mahmoodsafwat23@gmail.com" class="social-icon"
+            data-aos="fade-zoom-in" target="_blank" rel="noopener noreferrer" aria-label="Email">
+            <i class="fa-brands fa-google"></i>
+          </a>
+          <a href="https://www.linkedin.com/in/mahmoud-safwat-46328136b" class="social-icon" data-aos="fade-zoom-in"
+            target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+            <i class="fa-brands fa-linkedin-in"></i>
+          </a>
+        </div>
+        <div class="contact-map" aria-label="Location map" data-aos="fade-zoom-in">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7292349.375640106!2d36.17368546005478!3d26.817123361222595!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14368976c35c36e9%3A0x2c45a00925c4c444!2z2YXYtdix!5e0!3m2!1sar!2seg!4v1755080528164!5m2!1sar!2seg"
+            width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </section>
+      <!-- زر الرجوع للأعلى -->
+      <button id="backToTop" title="Go to top">
+        ↑
+      </button>
+
+    </main>
+  </div>
+
+
+
+  <!-- Scripts -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="main.js"></script>
+  <script src="login.js"></script>
+</body>
+
+</html>

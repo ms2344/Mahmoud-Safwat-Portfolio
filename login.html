@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://kit.fontawesome.com/64d58efce2.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="login.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <title>Login / Sign Up</title>
+</head>
+
+<body>
+    <div class="container">
+        <div class="forms-container">
+            <div class="signin-signup">
+
+                <!-- Login Form -->
+                <form onsubmit="event.preventDefault(); signIn();" class="sign-in-form">
+                    <h2 class="title">Sign in</h2>
+
+                    <div class="input-field">
+                        <i class="fas fa-user"></i>
+                        <input id="login-email" type="email" placeholder="Email" required autocomplete="off" />
+                    </div>
+                    <div class="input-field">
+                        <i class="fas fa-lock"></i>
+                        <input id="login-password" type="password" placeholder="Password" required autocomplete="off" />
+                    </div>
+
+                    <input type="submit" value="Login" class="btn solid" />
+
+                    <p class="social-text">Or Sign in with social platforms</p>
+                    <div class="social-media">
+                        <a href="https://www.facebook.com/share/1GMvYdsNCq/" class="social-icon" target="_blank"
+                            rel="noopener noreferrer" aria-label="Facebook">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+                        <a href="https://wa.me/201556202384?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%A3%D9%83%D8%AA%D8%B1"
+                            class="social-icon" target="_blank" aria-label="WhatsApp">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=mahmoodsafwat23@gmail.com"
+                            class="social-icon" target="_blank" rel="noopener noreferrer" aria-label="Email">
+                            <i class="fa-brands fa-google"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/mahmoud-safwat-46328136b" class="social-icon"
+                            target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+                    </div>
+                </form>
+
+                <!-- Sign Up Form -->
+                <form onsubmit="event.preventDefault(); signUp();" class="sign-up-form">
+                    <h2 class="title">Sign up</h2>
+
+                    <div class="input-field">
+                        <i class="fas fa-user"></i>
+                        <input id="signup-name" type="text" placeholder="Username" required autocomplete="off" />
+                    </div>
+                    <div class="input-field">
+                        <i class="fas fa-envelope"></i>
+                        <input id="signup-email" type="email" placeholder="Email" required autocomplete="off" />
+                    </div>
+                    <div class="input-field">
+                        <i class="fas fa-phone"></i>
+                        <input id="signup-phone" type="text" placeholder="Phone" required autocomplete="off" />
+                    </div>
+                    <div class="input-field">
+                        <i class="fas fa-lock"></i>
+                        <input id="signup-password" type="password" placeholder="Password" required
+                            autocomplete="off" />
+                    </div>
+                    <div class="input-field">
+                        <i class="fas fa-lock"></i>
+                        <input id="signup-confirm" type="password" placeholder="Confirm Password" required
+                            autocomplete="off" />
+                    </div>
+
+                    <input type="submit" class="btn" value="Sign up" />
+
+                    <p class="social-text">Or Sign up with social platforms</p>
+                    <div class="social-media">
+                        <a href="https://www.facebook.com/share/1GMvYdsNCq/" class="social-icon" target="_blank"
+                            rel="noopener noreferrer" aria-label="Facebook">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+                        <a href="https://wa.me/201556202384?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%A3%D9%83%D8%AA%D8%B1"
+                            class="social-icon" target="_blank" aria-label="WhatsApp">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=mahmoodsafwat23@gmail.com"
+                            class="social-icon" target="_blank" rel="noopener noreferrer" aria-label="Email">
+                            <i class="fa-brands fa-google"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/mahmoud-safwat-46328136b" class="social-icon"
+                            target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+                    </div>
+                </form>
+
+            </div>
+        </div>
+
+        <div class="panels-container">
+            <div class="panel left-panel">
+                <div class="content">
+                    <h3>New here?</h3>
+                    <p>Create an account to access the website.</p>
+                    <button class="btn transparent" id="sign-up-btn">Sign up</button>
+                </div>
+                <img src="images/log.svg" class="image" alt="Login Illustration" />
+            </div>
+
+            <div class="panel right-panel">
+                <div class="content">
+                    <h3>One of us?</h3>
+                    <p>Login to your account.</p>
+                    <button class="btn transparent" id="sign-in-btn">Sign in</button>
+                </div>
+                <img src="images/register.svg" class="image" alt="Register Illustration" />
+            </div>
+        </div>
+    </div>
+
+    <script src="login.js"></script>
+</body>
+
+</html>
